@@ -1,0 +1,8 @@
+.lampu {
+    width: 100px;
+    display: block;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    padding: 10px;
+}
